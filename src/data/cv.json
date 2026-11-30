@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repo": "Jollyhrothgar/resume",
-    "commit": "ea54026"
+    "commit": "58a3147"
   },
   "basics": {
     "name": "Mike Beaumier",
@@ -39,15 +39,16 @@
           "start": "2025-05",
           "end": null,
           "highlights": [
+            "Made bluegrassbook.com a community songbook kept current like a wiki, which no existing music tool offered: anyone signed in edits songs in place, edits commit to the song files automatically, and complex ones wait in a diff-driven moderation queue for admins",
             "Reverse-engineered the binary format of TablEdit, a long-standing desktop tab editor, so 786 tabs that needed the desktop program now play, print, and edit in any browser, and published an open, diffable notation format that programs can read and edit",
             "Built a library of 19,500+ bluegrass works by normalizing 15 sources in six formats into one record per song, with extraction ranging from custom HTML parsers to AI vision transcription of a handwritten 1981 songbook, and a searchable core of nearly 3,000 jam songs",
             "Designed and built the whole stack, from a static site with a search index rebuilt in CI to a Postgres backend with row-level security, sign-in, and 11 serverless functions, so a musician's correction shows in seconds and is committed to the song's files, which redeploy once tests pass",
             "Built a tab player that plays several instruments together in the browser, slowed down, looped, or in another key, and an editor where musicians write new tabs that play back",
-            "Partnered with YouTube banjo teacher Jim Pankey (156,000 subscribers, 20 million views) through cold outreach, landing a lesson video that sends viewers to the site's free tab; November 2026 brought 3,100+ new visitors, nearly five times October's",
-            "Ran bluegrassbook.com as a free, installable web app that keeps opened songs available offline, for under $5 a month"
+            "To grow its audience, partnered with YouTube banjo teacher Jim Pankey (156,000 subscribers, 20 million views) through cold outreach, landing a lesson video that sends viewers to the site's free tab",
+            "Ran bluegrassbook.com as a free, installable web app that keeps opened songs available offline"
           ],
           "projects": [],
-          "summary": "Song and tablature library for bluegrass musicians with about 7,000 visitors; founded it in May 2025, went full-time in November 2026, and owned product, engineering, and operations"
+          "summary": "Song and tablature library for bluegrass musicians worldwide, used by nearly 1,000 visitors in November 2026, up sixfold from October; founded it in May 2025, went full-time in November 2026, and owned product, engineering, and operations"
         }
       ]
     },
@@ -87,7 +88,7 @@
               "name": "Transformed and hardened vulnerability detection workflows",
               "year": "2025-2026",
               "highlights": [
-                "Automated the building of an interpretable classifier that matched the company's foundation-model vulnerability detector: a self-improving agent loop read its errors, wrote features from a security-knowledge library, and kept what helped",
+                "To learn whether the company's foundation-model vulnerability detector was limited by model or data, automated building an interpretable classifier that matched it: a self-improving agent loop read its errors, wrote features, and kept what helped",
                 "Designed and built an expert-in-the-loop annotation platform pairing structured LLM analysis (Pydantic AI) with expert review, which produced the company's gold-standard evaluation set for vulnerability detection in compiled code",
                 "Showed LoRA matching full fine-tuning of a 110M-parameter transformer for vulnerability detection in compiled code while training 1.07% of its parameters",
                 "Shaped the research direction toward agentic approaches with evidence from expert review, gradient-boosted baselines, and a LoRA study"
@@ -97,7 +98,7 @@
               "name": "Multi-agent orchestration and agent memory",
               "highlights": [
                 "Designed and built a multi-agent orchestrator that ran parallel coding agents (Claude Code, Codex, Gemini CLI) to plan, write, review, and validate code autonomously over multi-hour runs, before such tools were standard",
-                "Separated real defects from style preferences in code from parallel coding agents by having a second vendor's model (Claude or OpenAI) review each agent's work and arbitrating disagreements before merge",
+                "Made agent-written code verifiable, not assumed: a second vendor's model reviewed each agent's work, disagreements were arbitrated before merge, and the agents delivered a batch of production tickets across 3 repositories",
                 "Built long-term memory for coding agents, a Claude Code plugin with session hooks and durable journals, so what an agent learned carried across sessions and context compaction instead of being rediscovered",
                 "Built a service that condensed each coding-agent session (Claude Code, OpenCode) into a searchable, secret-redacted briefing with capped spend, so a person or another agent could resume after a crash or handoff"
               ]
@@ -135,8 +136,8 @@
               "name": "Redesigned and led engineering efforts to standardize all ML training operations as directed acyclic graphs",
               "year": "2025",
               "highlights": [
-                "Designed and built the research team's Dagster pipeline platform through production Kubernetes, cutting environment setup from days to minutes and letting researchers launch GPU training jobs themselves",
-                "Kept the research team's self-service pipeline platform architecturally coherent as adoption grew, writing its guide and design doc and guiding teammates through review as they built 3 research pipelines on it"
+                "Migrated the company from home-grown bash-script orchestration to off-the-shelf Dagster, ending upkeep of an in-house tool, and orchestrated its ML training on production Kubernetes, cutting environment setup from days to minutes and letting researchers launch GPU training jobs themselves",
+                "Built the research team's ML orchestration library, set it up to run Dagster on Kubernetes, and handed it off to the team to keep developing"
               ]
             },
             {
@@ -191,14 +192,15 @@
           "highlights": [],
           "projects": [
             {
-              "name": "Gemini review agent for ad-policy reviewers",
+              "name": "Gemini review copilot for ad-policy reviewers",
               "year": "2024-2025",
-              "summary": "Reviewers worked with a keyword highlighter that marked policy terms with no sense of context. This agent, a Chrome extension built on an agent architecture, read each page and pointed reviewers to the parts most likely to violate ad policy.",
+              "summary": "Reviewers worked with a keyword highlighter that marked policy terms with no sense of context. This copilot, a Chrome extension, read each page and pointed reviewers to the parts most likely to violate ad policy.",
               "highlights": [
-                "Conceived, prototyped, architected, and led the launch of a Gemini-powered LLM agent that flagged ad-policy violations for Google's content reviewers, used in 40,000+ reviews a day and raising throughput 30% in A/B tests",
+                "Conceived, prototyped, architected, and led the launch of a Gemini-powered LLM copilot that flagged ad-policy violations for Google's content reviewers, used in 40,000+ reviews a day and raising throughput 30% in A/B tests",
                 "Created the product area from nothing: defined its vision and roadmap, formed the working group, and won resources across teams and organizations to build it",
-                "Built and led the cross-functional team of engineers, analysts, and product managers that took the agent from prototype to production, and designed and built the A/B testing framework whose randomized controlled trials gated every launch",
-                "Architected the agent end to end, from the data infrastructure joining content crawling, ad serving, and review allocation to the LLM reasoning core and the Chrome extension"
+                "Built and led the cross-functional team of engineers, analysts, and product managers that took the copilot from prototype to production, and designed and built the A/B testing framework whose randomized controlled trials gated every launch",
+                "Architected the copilot end to end, from the data infrastructure joining content crawling, ad serving, and review allocation to the LLM reasoning core and the Chrome extension",
+                "Designed the copilot for internet scale: split long pages into chunks and classified passages by policy category in one few-shot LLM call per chunk, with every policy distilled into the prompt, so no retrieval layer was needed"
               ]
             },
             {
@@ -328,7 +330,7 @@
             "Built the end-to-end data and ML pipeline for a mobile EV-charging pilot, from a daily vehicle-telemetry pipeline and stakeholder dashboard to models predicting battery state, destination, and parking time",
             "Built Mercedes' first ML model of tire replacement, using hierarchical modeling to time proactive dealership outreach",
             "Built and improved the consistency-testing framework for MBUX, Mercedes' 2018 flagship head-unit software, across multiple platforms",
-            "Built a Python decorator library that generated REST APIs and web UIs from plain Python functions"
+            "Built a Python decorator library that generated REST APIs and web UIs from plain Python functions, and prototyped a Slack chatbot that used intent classification to answer plain-English questions with SQL queries and charts"
           ],
           "projects": [],
           "summary": "Machine learning for in-car personalization and vehicle service analytics"
