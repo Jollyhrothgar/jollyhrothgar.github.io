@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repo": "Jollyhrothgar/resume",
-    "commit": "58a3147"
+    "commit": "3903429"
   },
   "basics": {
     "name": "Mike Beaumier",
@@ -39,16 +39,16 @@
           "start": "2025-05",
           "end": null,
           "highlights": [
-            "Made bluegrassbook.com a community songbook kept current like a wiki, which no existing music tool offered: anyone signed in edits songs in place, edits commit to the song files automatically, and complex ones wait in a diff-driven moderation queue for admins",
-            "Reverse-engineered the binary format of TablEdit, a long-standing desktop tab editor, so 786 tabs that needed the desktop program now play, print, and edit in any browser, and published an open, diffable notation format that programs can read and edit",
-            "Built a library of 19,500+ bluegrass works by normalizing 15 sources in six formats into one record per song, with extraction ranging from custom HTML parsers to AI vision transcription of a handwritten 1981 songbook, and a searchable core of nearly 3,000 jam songs",
-            "Designed and built the whole stack, from a static site with a search index rebuilt in CI to a Postgres backend with row-level security, sign-in, and 11 serverless functions, so a musician's correction shows in seconds and is committed to the song's files, which redeploy once tests pass",
-            "Built a tab player that plays several instruments together in the browser, slowed down, looped, or in another key, and an editor where musicians write new tabs that play back",
-            "To grow its audience, partnered with YouTube banjo teacher Jim Pankey (156,000 subscribers, 20 million views) through cold outreach, landing a lesson video that sends viewers to the site's free tab",
-            "Ran bluegrassbook.com as a free, installable web app that keeps opened songs available offline"
+            "Built the shared songbook bluegrass never had: jams keep printing their own jam books or fake books of the same songs, with no way to share or correct them, so bluegrassbook.com works the way a jam does, edited by its players and always current",
+            "Architected and built the data pipeline that normalizes 19,500+ musical works from 15 sources in six formats, from website HTML to a handwritten 1981 songbook, into one editable representation of lyrics, chords, and tabs, so one set of editors and renderers serves the whole library",
+            "Designed and built automatic genre tagging for the whole library from the MusicBrainz music database, placing each song it finds there by who wrote it and which players across the bluegrass canon recorded it; it organizes the collections musicians browse, and musicians can correct any label",
+            "Reverse-engineered TablEdit's closed binary format, the most common format for bluegrass tabs, so musicians open, play, edit, and print their TablEdit files free in any browser",
+            "Architected and built the full stack: a static web app with in-browser search, a Postgres backend with row-level security and sign-in, serverless functions that turn each musician's edit into a versioned commit and hold complex ones for moderation, and CI on a self-hosted home-lab runner that tests every change and deploys the site",
+            "Built a notation editor and player that opens TablEdit files and the site's open tab format and plays several instruments together in the browser, slowed down, looped, or in another key",
+            "Partnered with Jim Pankey, one of YouTube's most-followed banjo teachers (156,000 subscribers, 20 million views), who beta-tested the site, saw seven of his requests ship the next day, and made a lesson video that sends viewers to its free tab"
           ],
           "projects": [],
-          "summary": "Song and tablature library for bluegrass musicians worldwide, used by nearly 1,000 visitors in November 2026, up sixfold from October; founded it in May 2025, went full-time in November 2026, and owned product, engineering, and operations"
+          "summary": "Free, installable web app where bluegrass musicians worldwide find, play, and correct the songs called at jams, with lyrics, chords, and tablature anyone can edit. Used by nearly 1,000 visitors in November 2026, up sixfold from October. Founded it in May 2025; full-time since November 2026 as its architect, product lead, and sole engineer"
         }
       ]
     },
