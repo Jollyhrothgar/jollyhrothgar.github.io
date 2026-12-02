@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repo": "Jollyhrothgar/resume",
-    "commit": "3903429"
+    "commit": "784412d"
   },
   "basics": {
     "name": "Mike Beaumier",
@@ -198,8 +198,8 @@
               "highlights": [
                 "Conceived, prototyped, architected, and led the launch of a Gemini-powered LLM copilot that flagged ad-policy violations for Google's content reviewers, used in 40,000+ reviews a day and raising throughput 30% in A/B tests",
                 "Created the product area from nothing: defined its vision and roadmap, formed the working group, and won resources across teams and organizations to build it",
-                "Built and led the cross-functional team of engineers, analysts, and product managers that took the copilot from prototype to production, and designed and built the A/B testing framework whose randomized controlled trials gated every launch",
-                "Architected the copilot end to end, from the data infrastructure joining content crawling, ad serving, and review allocation to the LLM reasoning core and the Chrome extension",
+                "Built and led the team of engineers, analysts, and product managers that took the copilot from prototype to production, specifying the system end to end: data infrastructure, an LLM reasoning core, and a Chrome extension for reviewers",
+                "Designed and scoped the A/B testing framework whose randomized controlled trials gated every launch of the copilot, guided the engineer who built it, and ran the post-launch A/B testing, so the effect measured at each launch was causal",
                 "Designed the copilot for internet scale: split long pages into chunks and classified passages by policy category in one few-shot LLM call per chunk, with every policy distilled into the prompt, so no retrieval layer was needed"
               ]
             },
@@ -264,7 +264,7 @@
             {
               "name": "Revenue-based routing for new advertisers",
               "highlights": [
-                "Built the data and real-time pipelines for a team model that classified each new advertiser's 91-day revenue bucket to pick its sales treatment, routing $8B+ in revenue across 7M+ new advertisers",
+                "Built and launched the AutoML model, time-bucketed features, and data and real-time pipelines that recommended each new advertiser's sales treatment from its predicted 91-day revenue, routing $8B+ in revenue across 7M+ new advertisers",
                 "Gave a tabular AutoML revenue-routing model time-series awareness with trend-line features fit to each account's recent history, its largest gain: precision up 20%+ on high-spend advertisers",
                 "Mentored and onboarded new members of the team behind Google's $8B+ new-advertiser revenue-routing model, kept its data pipelines stable, wrote the model's documentation, and presented its results to leadership"
               ]
